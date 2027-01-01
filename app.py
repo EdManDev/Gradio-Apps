@@ -1,5 +1,6 @@
 import gradio as gr
 import time
+from huggingface_hub import inferenceClient
 
 def reference(*args):
     time.sleep(0.5)
